@@ -7,3 +7,6 @@ markdown
 graphviz
 langchain
 beautifulsoup4
+flask
+markdown2
+beautifulsoup4

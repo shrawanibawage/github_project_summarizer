@@ -77,7 +77,17 @@ This installs all required Python packages:
 - `python-dotenv` - Environment variables
 - `anthropic` - Claude API
 - `openai` - OpenAI API
+- `flask` - Web framework for the UI
+- `markdown2` - Convert markdown to HTML
 - And others...
+
+After installation you can run the command-line tool as described below, or start the web interface with:
+
+```bash
+python -m src.app
+```
+
+Then point your browser at http://127.0.0.1:5000 to access the UI.
 
 ### Step 4: Verify Installation
 

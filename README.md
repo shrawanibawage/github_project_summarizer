@@ -84,6 +84,18 @@ This will generate:
 - Text-based architecture diagram
 - All in the `outputs/` directory
 
+#### Web Interface
+
+A simple web UI is also provided. After installing dependencies (including Flask and markdown2), run:
+
+```bash
+python -m src.app
+```
+
+Open your browser and navigate to [http://127.0.0.1:5000](http://127.0.0.1:5000). Enter a GitHub repository URL and submit; the system will display the analysis results directly in the browser.
+
+The full markdown report is still saved in the `outputs/` folder.
+
 ## 🛠️ Architecture
 
 ```

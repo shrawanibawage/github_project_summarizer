@@ -39,6 +39,14 @@ python main.py https://github.com/torvalds/linux
 python main.py https://github.com/django/django
 ```
 
+### Web UI
+```bash
+# Start the Flask-based web interface
+python -m src.app
+```
+
+Open http://127.0.0.1:5000 in your browser and enter a GitHub link.
+
 ### Using Example Script
 ```bash
 # Run example with multiple repos

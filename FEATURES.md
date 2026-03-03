@@ -4,6 +4,8 @@ Complete documentation of all features in the GitHub Summarizer system.
 
 ## Core Features
 
+- **Web Interface** – simple Flask UI accepts a GitHub link and displays the analysis results in the browser, including overview, architecture diagrams, and full report download.
+
 ### 1. Repository Analysis 📊
 
 The system analyzes GitHub repositories to extract:
