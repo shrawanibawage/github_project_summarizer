@@ -1,0 +1,9 @@
+requests
+PyGithub
+python-dotenv
+anthropic
+openai
+markdown
+graphviz
+langchain
+beautifulsoup4
